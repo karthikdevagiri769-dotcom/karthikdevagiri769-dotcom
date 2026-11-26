@@ -10,11 +10,11 @@ I'm looking for opportunities where I can contribute to software development, em
 - **Hardware and connected systems:** Arduino, IoT
 - **Tools:** Git, GitHub
 
-## Projects
+## Project
 
-- [Automated Excel Report Generator](https://github.com/karthikdevagiri769-dotcom/automated-excel-report-generator) — Python tool that processes sales data and generates an Excel report.
-- [Python Project](https://github.com/karthikdevagiri769-dotcom/python-project) — Tkinter-based Rakhi surprise app with personalized names and multimedia.
-- [30 Days of Data Analysis](https://github.com/karthikdevagiri769-dotcom/30-Days-of-Data-Analysis-Challenge) — Practice and learning notes covering Python, Pandas, Excel, and SQL.
+### Speaking System for Mute People Using Hand Gestures
+
+An assistive communication project idea focused on recognizing hand gestures and converting them into spoken messages.
 
 ## Areas I'm interested in
 
